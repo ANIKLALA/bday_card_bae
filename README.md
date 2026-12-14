@@ -13,8 +13,10 @@ If you have BlueJ (it's free, you can get it at https://www.bluej.org/), open it
 Here's the code:
 
 
-// just copy paste this code in Bluj and compile 
 
+
+```java
+// just copy paste this code in BlueJ and compile
 
 
 import javax.swing.*;
@@ -27,7 +29,7 @@ import java.util.Random;
 
 public class paklu extends JPanel implements ActionListener, MouseListener {
 
-    // rewrite ur name.. I rlly hope ur bf's name isn't aviraj if it is then we already got two things in common
+    // rewrite ur name of the boyfriend(or recipient) here.. I rlly hope ur bf's name isn't aviraj if it is then we already got two things in common
     private String recipient = "Aviraj";
     private String message = "Wishing you a day filled with joy, laughter and cake and me !";
     private String sender = "From momo";
@@ -269,8 +271,7 @@ private static class Confetti {
     }
 }
 
-
-
+```
 
 Please change the words before you give it to anyone. If your card still has my boyfriend's name on it, that's not a gift, that's a crime scene.
 
