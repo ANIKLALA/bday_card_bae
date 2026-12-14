@@ -1,4 +1,18 @@
 # bday_card_bae
+
+My boyfriend is an engineer. This is a man who reads documentation for fun and has opinions about tabs versus spaces. So when his birthday showed up this year, I knew a card from the shop wasn't going to cut it. I did the only logical thing and wrote him a birthday card in code, as a surprise. I love him a lot, and apparently that love now has a compile button.
+
+It took longer than I will admit in public. There were bugs. I once stared at a single missing semicolon for an embarrassing amount of time while questioning my life choices. But it compiled, it ran, and he was so surprised that I'm calling the whole thing a win.
+
+Now I'm sharing it, because I'm generous like that. Take it, swap in your own names and words, and give it to whoever you love. Your partner, your best friend, your mom, your cat. I won't ask questions, and I won't judge the cat.
+
+A quick note on the fine print: I wrote this in BlueJ, so it only works with Java. Sorry to everyone it leaves out, I didn't plan for it to be exclusive, I just built it with the tools I had. A universal version is on my to-do list and will arrive when it's ready, not a minute sooner.
+
+If you have BlueJ (it's free, you can get it at https://www.bluej.org/), open it, start a new project, make a new class, and paste in the code below. Change the names and messages to yours, compile it, and run it. If it works, you're a genius. If it doesn't, you're a programmer, so welcome to the club.
+
+Here's the code:
+
+
 // just copy paste this code in Bluj and compile 
 
 
@@ -13,7 +27,7 @@ import java.util.Random;
 
 public class paklu extends JPanel implements ActionListener, MouseListener {
 
-    // rewrite ur name 
+    // rewrite ur name.. I rlly hope ur bf's name isn't aviraj if it is then we already got two things in common
     private String recipient = "Aviraj";
     private String message = "Wishing you a day filled with joy, laughter and cake and me !";
     private String sender = "From momo";
@@ -254,3 +268,11 @@ private static class Confetti {
         });
     }
 }
+
+
+
+
+Please change the words before you give it to anyone. If your card still has my boyfriend's name on it, that's not a gift, that's a crime scene.
+
+If you use it, I hope it makes someone's day. Star or watch this repo if you want to know when the universal version drops.
+all my love , Aniksha ☆
